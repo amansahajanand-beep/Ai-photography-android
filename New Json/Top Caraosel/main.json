@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "id": "christmas",
+      "name": "Christmas",
+      "subTitle": "Festive holiday magic",
+      "preview_url": "https://YOUR-CDN/Videos/Top%20Carousel/christmas_magic_720p.mp4"
+    },
+    {
+      "id": "cinematic",
+      "name": "Cinematic",
+      "subTitle": "Movie-style portraits",
+      "preview_url": "https://YOUR-CDN/Videos/Top%20Carousel/cinematic_magic_720p.mp4"
+    },
+    {
+      "id": "diwali",
+      "name": "Diwali",
+      "subTitle": "Festival of lights",
+      "preview_url": "https://YOUR-CDN/Videos/Top%20Carousel/diwali_magic_720p.mp4"
+    },
+    {
+      "id": "halloween",
+      "name": "Halloween",
+      "subTitle": "Spooky season looks",
+      "preview_url": "https://YOUR-CDN/Videos/Top%20Carousel/halloween_magic_720p.mp4"
+    }
+  ]
+}

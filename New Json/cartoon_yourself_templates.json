@@ -1,0 +1,346 @@
+{
+  "categories": [
+    {
+      "id": "cartoon_yourself",
+      "name": "Cartoon Yourself",
+      "templates": [
+        {
+          "id": "jpcartoon",
+          "name": "Japanese Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_japanese_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "anime",
+          "name": "Anime Style",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_anime_style.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "retro_anime_90s",
+          "name": "90s Anime",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_90s_anime.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "shoujo_manga",
+          "name": "Shojo Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_shojo_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "black_white_manga",
+          "name": "Mono Manga",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_mono_manga.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "korean_webtoon",
+          "name": "K-Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_k_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "hkcartoon",
+          "name": "HK Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_hk_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "hongkong",
+          "name": "Hong Kong Comic",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_hong_kong_comic.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "amcartoon",
+          "name": "American Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_american_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "comic",
+          "name": "Comic Book",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_comic_book.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "classic_cartoon",
+          "name": "Vintage Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_vintage_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "tccartoon",
+          "name": "Cute Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_cute_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "ukiyoe_cartoon",
+          "name": "Ukiyo Art",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_ukiyo_art.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "animation3d",
+          "name": "3D Animated",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_3d_animated.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "3d_cartoon",
+          "name": "3D Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_3d_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "3d",
+          "name": "3D Style",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_3d_style.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "3d_game",
+          "name": "Game Render 3D",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_game_render_3d.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "pixar",
+          "name": "Studio 3D",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_studio_3d.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "pixar_plus",
+          "name": "Studio 3D Plus",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_studio_3d_plus.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "handdrawn",
+          "name": "Hand Sketch",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_hand_sketch.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "sketch",
+          "name": "Line Sketch",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_line_sketch.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "pencil_drawing_2",
+          "name": "Graphite Sketch",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_graphite_sketch.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "colored_pencil",
+          "name": "Color Pencil Sketch",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_color_pencil_sketch.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "watercolor",
+          "name": "Watercolor Wash",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_watercolor_wash.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "gouache",
+          "name": "Gouache Paint",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_gouache_paint.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "oil_painting",
+          "name": "Oil Canvas",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_oil_canvas.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "pastel_drawing",
+          "name": "Soft Pastel",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_soft_pastel.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "ink_wash",
+          "name": "Ink Brush",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_ink_brush.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "claborate",
+          "name": "Detailed Art",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_detailed_art.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "paper_cut",
+          "name": "Papercraft",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_papercraft.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "fashion_illustration",
+          "name": "Fashion Sketch",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_fashion_sketch.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "concept_art",
+          "name": "Concept Sketch",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_concept_sketch.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "flat_vector",
+          "name": "Flat Illustration",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_flat_illustration.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "sticker_cartoon",
+          "name": "Sticker Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_sticker_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "low_poly",
+          "name": "Polygon Art",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_polygon_art.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "pixel_art",
+          "name": "8-Bit Pixel",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_8_bit_pixel.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "clay_animation",
+          "name": "Claymation Look",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_claymation_look.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "felt_doll",
+          "name": "Felt Toy",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_felt_toy.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "western",
+          "name": "Western Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_western_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "angel",
+          "name": "Celestial Angel",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_celestial_angel.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "demon",
+          "name": "Dark Demon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_dark_demon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "cyberpunk",
+          "name": "Neon Cyber",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_neon_cyber.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "steampunk",
+          "name": "Steam Gear",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_steam_gear.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "noir_comic",
+          "name": "Dark Noir",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_dark_noir.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "bopu_cartoon",
+          "name": "Bubble Toon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_bubble_toon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "crayon_childlike",
+          "name": "Kids Crayon",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_kids_crayon.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "artstyle",
+          "name": "Artistic",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_artistic.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        },
+        {
+          "id": "famous",
+          "name": "Celebrity Style",
+          "preview_url": "https://aiphotography.brainfungames.com/templates/cartoon_celebrity_style.jpg",
+          "aspect_ratio": "9:16",
+          "cost_coins": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "categories": [
+    {
+      "id": "old_money",
+      "name": "Old Money",
+      "templates": [
+        {
+          "id": "velvet_lounge",
+          "name": "Velvet Lounge",
+          "preview_url": "https://YOUR-CDN/templates/velvet_lounge.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Using the provided reference image, recreate the same composition, framing, pose, camera angle, lighting, interior setting, wardrobe aesthetic, color palette, and nostalgic atmosphere with the new subject. Identity preservation: Preserve the subject’s exact identity, facial structure and features, skin tone, age, hairstyle, and natural body proportions. Do not alter recognizable characteristics or excessively beautify the face. Create a photorealistic 1970s-inspired vintage fashion portrait.",
+          "style_desc_prompt": "Subject sitting confidently in a dark green vintage armchair, legs apart, one arm along the chair, the other hand relaxed near the lap; casual, sophisticated pose, slightly off-camera gaze. Vertical full-body composition. Retro tailored clothing adapted to their gender and appearance: warm rust-brown blazer, patterned vintage shirt or top, high-waisted flared trousers, classic belt, leather footwear, optional retro sunglasses; rich earthy tones, 1970s silhouettes. Cozy vintage living room: wooden TV console with an old CRT television, patterned curtains, glowing table lamp, rotary telephone, leafy plants, wooden furniture, patterned carpet. Warm tungsten lighting, soft shadows, natural skin texture, realistic fabric details, shallow depth of field, analog-film grain, subtle softness, faded colors. Negative: modern electronics, smartphones, contemporary decor, CGI, cartoon, plastic skin, excessive retouching, altered identity, distorted anatomy, extra fingers, text overlays, watermark."
+        },
+        {
+          "id": "golden_hour",
+          "name": "Golden Hour",
+          "preview_url": "https://YOUR-CDN/templates/golden_hour.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Using the provided reference image, recreate the same composition, framing, pose, lighting, wardrobe aesthetic, background, color palette, and nostalgic atmosphere with the new subject. Identity preservation: Maintain the subject’s exact identity, facial features, face shape, skin tone, age, hairstyle, and recognizable characteristics. Do not alter or excessively beautify their appearance. Create a photorealistic vintage Indian lifestyle portrait with a warm 1970s–1980s film aesthetic.",
+          "style_desc_prompt": "Frame the subject from the waist up, seated gracefully indoors, relaxed posture, shoulders slightly angled, gentle gaze just off-camera; elegant, natural expression, softly styled appearance. Graceful, traditional-inspired clothing with delicate embroidery, flowing fabric, and warm mustard-yellow, cream, or golden tones, adapted to the subject’s gender and style; subtle vintage jewelry or accessories where appropriate. Cozy nostalgic interior: wooden-framed window, sheer curtains, antique radio, vintage rotary telephone, wooden furniture, delicate floral accents. Warm golden window light, soft facial highlights, gentle shadows, shallow depth of field, softly blurred background. Analog film: fine grain, subtle softness, warm faded colors, natural skin texture, realistic fabric details, gentle cinematic contrast. Negative: modern decor, smartphones, CGI, cartoon, plastic skin, excessive retouching, distorted anatomy, altered identity, extra fingers, text, watermark."
+        },
+        {
+          "id": "desi_charm",
+          "name": "Desi Charm",
+          "preview_url": "https://YOUR-CDN/templates/desi_charm.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Using the provided reference image, recreate the same composition, framing, pose, lighting, wardrobe aesthetic, background, color palette, and nostalgic mood with the new subject. Identity preservation: Preserve the subject’s exact identity, facial structure and features, skin tone, age, hairstyle, and recognizable characteristics. Do not alter identity or excessively beautify the face. Create a photorealistic vintage Indian editorial portrait with a nostalgic 1970s–1980s aesthetic.",
+          "style_desc_prompt": "Vertical waist-up composition, subject standing near a doorway, holding a cream vintage landline telephone receiver near the ear. Relaxed, elegant pose, one hand holding the receiver, the other resting near the waist, gentle confident expression, gaze toward camera. Traditional-inspired clothing with delicate floral prints, rich red borders, warm beige and muted red tones, vintage accessories, adapted to the subject’s gender and appearance; jewelry and hair styling identity unchanged. Softly lit vintage interior: dark doorway, warm beige walls, wooden furniture, shallow background blur. Warm directional lighting, natural skin texture, gentle shadows, cinematic depth of field. Analog film: fine grain, subtle softness, warm faded colors, realistic fabric texture, gentle highlights, nostalgic photographic contrast. Negative: modern smartphone, contemporary decor, CGI, cartoon, plastic skin, excessive retouching, altered identity, distorted anatomy, extra fingers, text, watermark."
+        },
+        {
+          "id": "cozy_memories",
+          "name": "Cozy Memories",
+          "preview_url": "https://YOUR-CDN/templates/cozy_memories.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Using the provided reference image, recreate the same composition, framing, pose, lighting, interior setting, wardrobe aesthetic, color palette, and nostalgic mood with the new subject. Identity preservation: Preserve the subject’s exact identity, facial features, face shape, skin tone, age, hairstyle, and recognizable characteristics. Do not alter their identity or apply excessive beautification. Create a photorealistic vintage 1980s lifestyle portrait. Vertical three-quarter seated portrait.",
+          "style_desc_prompt": "Subject sitting comfortably on a floral-patterned vintage sofa, legs casually crossed, one elbow resting on the sofa arm or knee, one hand gently supporting the cheek. Relaxed, warm expression, direct eye contact. Colorful retro patterned clothing, relaxed denim or era-appropriate bottoms, tasteful vintage accessories adapted to their gender and appearance; preserve the reference’s vibrant prints and warm mustard, rust, teal, and earthy tones. Cozy nostalgic living room: floral upholstery, glowing table lamp, vintage rotary telephone, framed vinyl records, wooden furniture, leafy plants. Warm tungsten lighting, soft shadows, natural skin texture, gently blurred background. Analog film: fine grain, subtle softness, warm faded colors, gentle highlights, realistic textures, cinematic vintage contrast. Negative: modern decor, smartphones, CGI, cartoon, plastic skin, excessive retouching, oversharpening, distorted anatomy, altered identity, extra fingers, text, watermark."
+        },
+        {
+          "id": "classic_drive",
+          "name": "Classic Drive",
+          "preview_url": "https://YOUR-CDN/templates/classic_drive.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Using the provided reference image, recreate the same composition, framing, pose, camera angle, lighting, environment, wardrobe aesthetic, and nostalgic atmosphere with the new subject. Identity preservation: Preserve the subject’s exact identity, facial features, face shape, skin tone, age, hairstyle, and natural proportions. Do not alter their recognizable appearance. Create a photorealistic 1970s-inspired vintage street-fashion portrait. Vertical full-body composition. Hands in pockets.",
+          "style_desc_prompt": "Subject leaning casually against the front of a classic olive-green vintage automobile on an old-fashioned urban street. Relaxed crossed-leg stance, confident expression, looking slightly away from camera. Retro clothing adapted to their gender and appearance: brown leather jacket or vintage outerwear, patterned shirt or top, high-waisted blue denim or period-appropriate trousers, classic belt, vintage leather footwear; earthy colors, 1970s silhouettes. Old record-store neighborhood: brick storefronts, vintage music signs, utility poles, classic street details. Warm late-afternoon sunlight, long shadows, realistic reflections on the car, blurred background. Subtle analog-film grain, warm faded tones, natural skin texture, realistic fabric details, soft cinematic contrast, vintage photography character. Negative: modern cars, smartphones, modern storefronts, CGI, cartoon, plastic skin, excessive retouching, altered identity, distorted anatomy, extra fingers, text overlays, watermark."
+        },
+        {
+          "id": "golden_meadow",
+          "name": "Golden Meadow",
+          "preview_url": "https://YOUR-CDN/templates/golden_meadow.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Using the provided reference image, recreate the same composition, framing, pose, camera angle, lighting, environment, wardrobe aesthetic, color palette, and nostalgic mood with the new subject. Identity preservation: Preserve the subject’s exact identity, facial features, face shape, skin tone, age, hairstyle, and natural body proportions. Do not alter recognizable characteristics or excessively beautify the face. Create a photorealistic 1970s-inspired vintage outdoor fashion portrait.",
+          "style_desc_prompt": "Subject standing confidently in a landscaped garden, facing the camera with a calm expression, legs apart, both hands casually in trouser pockets. Centered vertical full-body composition. 1970s-inspired clothing adapted to their gender and appearance: warm cream or beige patterned shirt or top, high-waisted brown flared trousers or period-appropriate bottoms, classic belt, vintage footwear; earthy colors, retro silhouettes, realistic fabric textures. Garden: large tree overhead, fallen autumn leaves, green grass, flowering shrubs, potted plants, low stone wall, decorative fountain in the background. Warm late-afternoon sunlight, soft shadows, gentle background blur, realistic skin texture, cinematic depth of field. Subtle analog-film grain, faded warm colors, mild softness, vintage photographic contrast. Negative: modern fashion, smartphones, modern architecture, CGI, cartoon, plastic skin, excessive retouching, altered identity, distorted anatomy, extra fingers, text, watermark."
+        }
+      ]
+    }
+  ]
+}

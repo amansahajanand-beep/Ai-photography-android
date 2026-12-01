@@ -1,0 +1,61 @@
+{
+  "groups": [
+    {
+      "id": "ai_photography",
+      "name": "AI Photography",
+      "children": [
+        {
+          "id": "80s_90s",
+          "name": "80s & 90s",
+          "subTitle": "Classic 80s & 90s Retro Vibes"
+        },
+        {
+          "id": "linkedin_headshot",
+          "name": "LinkedIn Headshot",
+          "subTitle": "Create A Polishes Professional Portrait"
+        },
+        {
+          "id": "old_money",
+          "name": "Old Money",
+          "subTitle": "Quiet luxury, timeless portraits"
+        }
+      ]
+    },
+    {
+      "id": "hairstyle",
+      "name": "Hairstyle",
+      "children": [
+        {
+          "id": "hairstyle_men",
+          "name": "Men"
+        },
+        {
+          "id": "hairstyle_women",
+          "name": "Women"
+        },
+        {
+          "id": "hairstyle_baby",
+          "name": "Baby"
+        }
+      ]
+    },
+    {
+      "id": "fun",
+      "name": "Fun",
+      "children": [
+        {
+          "id": "fun_men",
+          "name": "Men"
+        },
+        {
+          "id": "fun_women",
+          "name": "Women"
+        },
+        {
+          "id": "fun_baby",
+          "name": "Baby"
+        }
+      ]
+    }
+  ]
+}

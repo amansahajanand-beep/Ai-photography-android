@@ -1,0 +1,70 @@
+{
+  "categories": [
+    {
+      "id": "diwali",
+      "name": "Diwali",
+      "templates": [
+        {
+          "id": "diwali_rangoli_fireworks",
+          "name": "Diwali Rangoli Fireworks",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Diwali/Diwali%20Rangoli%20Fireworks.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Warm cinematic Diwali night portrait of a young person crouching low on a courtyard floor, leaning forward and carefully placing flower petals into a large colorful rangoli with one hand, other arm resting on the knee, head tilted down with a soft, happy, focused smile. Short thick wavy black hair falling slightly over the forehead, defined eyebrows, light stubble, barefoot, a black smartwatch on the wrist. Wearing a cream-ivory embroidered kurta with subtle gold detailing.",
+          "style_desc_prompt": "Rolled-up sleeves and matching cream churidar pants. Foreground: an intricate flower-petal and powder rangoli with a lotus-style design in magenta, yellow, orange, white and green, scattered rose and marigold petals, lit clay diyas with glowing flames placed around the design. Background: a large white mansion wrapped in thousands of warm fairy string lights, glowing windows, potted plants, rows of diyas along the path, a dark navy night sky with colorful fireworks bursting in pink, gold and green. Shot from a low angle, wide perspective. Warm golden-amber color palette against deep blue night sky, soft diya glow lighting the face and clothes, gentle rim light, golden bokeh, shallow depth of field, subject sharply in focus. Shot on 35mm f/1.8 lens, ultra-detailed skin, fabric, petal and flame texture, joyful, festive, celebratory mood, professional festival lifestyle photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "diwali_sparkler_night",
+          "name": "Diwali Sparkler Night",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Diwali/Diwali%20Sparkler%20Night.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Warm cinematic Diwali night portrait of a young person standing front-facing in a festively decorated courtyard, holding a single bright glowing sparkler with both hands at chest level, soft friendly smile, relaxed cheerful expression, looking straight at the camera. Short, thick, wavy black hair with a soft side-swept fringe, defined eyebrows, light stubble, warm natural skin tone, a black leather-strap wristwatch.",
+          "style_desc_prompt": "Wearing a cream-ivory textured cotton kurta with a mandarin collar, button placket and rolled-up sleeves. Foreground: sparkler throwing bright golden sparks and light trails near the hands. Background: a night terrace covered in warm white fairy string lights draped on frames and pillars, glowing golden bokeh orbs, hanging orange and red paper lanterns (akash kandil) with tassels, rows of tiny lights along the ground, dark night sky. Warm golden-amber color palette, soft sparkler glow lighting the face and kurta, gentle rim light, creamy bokeh, shallow depth of field, subject sharply in focus. Shot on 85mm f/1.8 lens, ultra-detailed skin, fabric and spark texture, joyful, warm, celebratory festive mood, professional festival lifestyle photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "diwali_sparkler",
+          "name": "Diwali Sparkler",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Diwali/Diwali%20Sparkler.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Warm cinematic Diwali festival portrait of a young person sitting gracefully on a polished temple-style floor, holding two bright glowing sparklers in both raised hands, head tilted playfully toward the camera, big joyful radiant smile, cheerful sparkling eyes. Long dark brown wavy hair with soft side-swept front strands, defined eyebrows, soft natural makeup, small bindi, gold jhumka earrings with pearl drops, stacked red and gold bangles on both wrists.",
+          "style_desc_prompt": "Wearing a cream-ivory anarkali-style outfit with pink and red floral print, gold-trimmed neckline and waistband, sheer pink dupatta with ornate gold border draped over the arms. Background: a decorated Diwali puja altar with a blurred ornate deity idol, hanging orange marigold garlands, warm golden string lights, brass lamps and lanterns, white pillar candles, rows of lit clay diyas with flower petals on the reflective floor. Sparklers throwing bright golden sparks, light trails and a soft smoke haze. Warm golden-orange and pink color palette, soft candlelight glow on the face, gentle rim light, glowing highlights, beautiful golden bokeh, shallow depth of field, subject sharply in focus. Shot on 50mm f/1.8 lens, ultra-detailed skin, embroidery and spark texture, joyful, celebratory, magical festive mood, professional festival lifestyle photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "diwali_rangoli",
+          "name": "Diwali Rangoli",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Diwali/Diwali%20Rangoli.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Warm cinematic Diwali festival portrait of a young person sitting gracefully on the floor of a decorated courtyard at dusk, leaning forward while carefully creating a large colorful rangoli with their fingertips, head tilted down with a soft, joyful, glowing smile, eyes gazing at the artwork. Dark brown hair in a loose elegant updo with soft wavy strands framing the face, defined eyebrows, soft natural makeup, small bindi, gold maang tikka, large gold jhumka earrings with pearl drops.",
+          "style_desc_prompt": "Stacked pink and gold bangles, a statement ring. Wearing a rich pink embroidered blouse with floral gold zari work, a flowing mustard-yellow lehenga with a patterned sheer dupatta and ornate gold border, pink contrast drape spread on the floor. Foreground: a vibrant circular rangoli in magenta, yellow, orange and green powder, brass bowls of colored rangoli powder, lit clay diyas, scattered marigold petals. Background: hanging orange and yellow marigold garlands, warm fairy string lights, brass lanterns with candles, green potted plants, a wooden door with stone steps, soft golden bokeh. Warm golden-orange and magenta color palette, soft candlelight glow, gentle rim light, rich warm shadows, shallow depth of field, subject sharply in focus. Shot on 50mm f/1.8 lens, ultra-detailed skin, embroidery, fabric and powder texture, joyful, festive, graceful mood, professional festival lifestyle photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "diwali_diya",
+          "name": "Diwali Diya",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Diwali/Diwali%20Diya.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Warm cinematic Diwali festival portrait of a young person standing in a beautifully decorated Indian home at night, holding a clay diya filled with marigold petals and a lit flame in both hands, head slightly tilted, soft gentle smile, warm glowing expression looking at the camera. Long wavy brown hair with golden highlights flowing over the shoulders, defined eyebrows, soft natural makeup, small bindi, large gold jhumka earrings with pearl drops, thin gold bangles.",
+          "style_desc_prompt": "Wearing an elegant cream-ivory embroidered anarkali-style outfit with intricate gold zari work, sheer matching dupatta with golden border. Background: festive Diwali decor, hanging marigold flower garlands in orange and yellow, rows of lit clay diyas with rose and marigold petals, a tall brass samai lamp with glowing flames, warm string fairy lights, carved wooden furniture, a blurred night city skyline with golden bokeh. Warm golden-orange color palette, soft candlelight glow on the face, gentle rim light, rich warm shadows, glowing highlights, shallow depth of field, subject sharply in focus. Shot on 85mm f/1.8 lens, ultra-detailed skin, embroidery and flame texture, joyful, serene, festive mood, professional festival lifestyle photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        }
+      ]
+    }
+  ]
+}

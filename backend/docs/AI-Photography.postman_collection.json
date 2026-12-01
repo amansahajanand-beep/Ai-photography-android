@@ -1,0 +1,72 @@
+{
+  "info": {
+    "name": "AI Photography Backend",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" },
+    { "key": "deviceId", "value": "device-123" }
+  ],
+  "item": [
+    { "name": "1. System", "item": [
+      { "name": "Health", "request": { "method": "GET", "url": "{{baseUrl}}/health" } }
+    ]},
+    { "name": "2. AI Photography", "item": [
+      { "name": "Get categories", "request": { "method": "GET", "url": "{{baseUrl}}/api/categories" } },
+      { "name": "Get category by id", "request": { "method": "GET", "url": "{{baseUrl}}/api/categories/CATEGORY_ID" } },
+      { "name": "List images", "request": { "method": "GET", "url": {
+        "raw": "{{baseUrl}}/api/images?category=CATEGORY_ID&limit=20",
+        "host": ["{{baseUrl}}"], "path": ["api", "images"],
+        "query": [
+          { "key": "category", "value": "CATEGORY_ID" },
+          { "key": "limit", "value": "20" },
+          { "key": "cursor", "value": "", "disabled": true }
+        ] } } },
+      { "name": "Get image by id", "request": { "method": "GET", "url": "{{baseUrl}}/api/images/IMAGE_ID" } },
+      { "name": "Template preview file", "request": { "method": "GET", "url": "{{baseUrl}}/templates/FILE.jpg" } }
+    ]},
+    { "name": "3. Hair - Browse", "item": [
+      { "name": "Info", "request": { "method": "GET", "url": "{{baseUrl}}/hair/" } },
+      { "name": "Categories", "request": { "method": "GET", "url": "{{baseUrl}}/hair/api/categories" } },
+      { "name": "Images (query)", "request": { "method": "GET", "url": {
+        "raw": "{{baseUrl}}/hair/api/images?category=home&subcategory=men_hairstyles&page=1&limit=20",
+        "host": ["{{baseUrl}}"], "path": ["hair", "api", "images"],
+        "query": [
+          { "key": "category", "value": "home" },
+          { "key": "subcategory", "value": "men_hairstyles" },
+          { "key": "page", "value": "1" },
+          { "key": "limit", "value": "20" }
+        ] } } },
+      { "name": "Images (path)", "request": { "method": "GET", "url": "{{baseUrl}}/hair/api/images/home/men_hairstyles" } },
+      { "name": "Videos (all)", "request": { "method": "GET", "url": "{{baseUrl}}/hair/api/videos" } },
+      { "name": "Videos by category", "request": { "method": "GET", "url": "{{baseUrl}}/hair/api/videos?category=IntroVideo" } },
+      { "name": "Image file", "request": { "method": "GET", "url": "{{baseUrl}}/hair/images/Beard/FILE.png" } }
+    ]},
+    { "name": "4. Hair - Generate", "item": [
+      { "name": "Check free limit", "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\n  \"device_id\": \"{{deviceId}}\"\n}" },
+        "url": "{{baseUrl}}/hair/api/check-free-limit" } },
+      { "name": "Change hairstyle", "request": {
+        "method": "POST",
+        "body": { "mode": "formdata", "formdata": [
+          { "key": "image", "type": "file", "src": [] },
+          { "key": "hair_style", "value": "BuzzCut", "type": "text" },
+          { "key": "color", "value": "black", "type": "text" },
+          { "key": "device_id", "value": "{{deviceId}}", "type": "text" },
+          { "key": "is_premium", "value": "false", "type": "text" }
+        ] },
+        "url": "{{baseUrl}}/hair/api/hairstyle" } },
+      { "name": "Change beard", "request": {
+        "method": "POST",
+        "body": { "mode": "formdata", "formdata": [
+          { "key": "image", "type": "file", "src": [] },
+          { "key": "beard_style", "value": "AnchorBeardClean", "type": "text" },
+          { "key": "device_id", "value": "{{deviceId}}", "type": "text" },
+          { "key": "is_premium", "value": "false", "type": "text" }
+        ] },
+        "url": "{{baseUrl}}/hair/api/hairstyle" } }
+    ]}
+  ]
+}

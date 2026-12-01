@@ -1,0 +1,82 @@
+{
+  "categories": [
+    {
+      "id": "cinematic",
+      "name": "Cinematic",
+      "templates": [
+        {
+          "id": "brooding_hero_above_the_misty_city",
+          "name": "Brooding Hero Above the Misty City",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Cinematic/Brooding%20Hero%20Above%20the%20Misty%20City.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Epic cinematic low-angle portrait of a young person sitting on an old stone ledge, one arm resting on a raised knee, gazing away into the distance with a brooding, intense, thoughtful expression, chin slightly lifted. Messy wavy black hair blowing in the wind, strong eyebrows, defined jawline, light stubble, rugged confident presence. Wearing an open-collar black shirt, a dark textured oversized coat with rolled-up sleeves, a thin pendant necklace, a leather-strap wristwatch and black trousers.",
+          "style_desc_prompt": "Background: a dramatic split sky, dark stormy smoke-like clouds on the left and a glowing golden sunset on the right, a majestic domed palace and historic city skyline silhouetted in mist, a calm river reflecting golden light, tiny city lights, floating glowing embers, sparks and dust particles in the air. Moody atmosphere, warm golden rim light on the face and shoulders, deep shadows, high contrast, teal-and-orange cinematic color grading, volumetric haze, atmospheric depth. Shot on 50mm f/1.8 lens, shallow depth of field, ultra-detailed skin, fabric and stone textures, epic movie poster style, powerful and emotional mood, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "golden_hour_car",
+          "name": "Golden Hour Car",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Cinematic/Golden%20Hour%20Car.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Cinematic golden hour lifestyle portrait of a young person leaning casually against the hood of a glossy black classic muscle car, one arm resting on the car, body relaxed, head turned slightly to the side, looking away into the distance with a calm, cool, confident expression. Messy wavy black hair swept up and tousled by the wind, strong eyebrows, defined jawline, light stubble, wearing stylish dark aviator sunglasses with reflective lenses.",
+          "style_desc_prompt": "Dressed in a black button-up shirt with an open collar, rolled-up sleeves and a chest pocket, plus a black leather-strap wristwatch. Background: a glowing orange sunset with a large sun low on the horizon, a blurred distant city skyline in warm haze, soft tree silhouettes, golden bokeh lights along a quiet road. Warm amber and orange color palette, strong golden rim light on the face and shoulders, soft lens glow, glossy reflections on the car body, deep shadows, high contrast. Shot on 85mm f/1.8 lens, shallow depth of field, subject sharply in focus, ultra-detailed skin, fabric and car paint texture, cinematic movie still, cool confident mood, professional fashion editorial photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "golden_hour_backlit",
+          "name": "Golden Hour Backlit",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Cinematic/Golden%20Hour%20Backlit.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Cinematic golden hour backlit portrait of a young person sitting on a stone balcony balustrade, head tilted back and slightly upward, eyes gazing softly toward the sky with a calm, dreamy, graceful expression, lips gently parted. Long dark wavy hair flowing freely in the wind, glowing golden strands lit by the sun, strong eyebrows, soft natural makeup, small drop earring.",
+          "style_desc_prompt": "Wearing a flowing ivory white sheer lace fabric draped over the shoulder, delicate floral embroidery and translucent texture catching the sunlight, elegant traditional-meets-modern style. Background: a glowing orange sunset with a large sun flare, a calm river reflecting golden light, a distant misty city skyline, blurred green trees with pink flowers, soft golden bokeh, an old stone balustrade. Warm amber and gold color palette, strong sun rim light outlining the hair and face, soft lens flare, glowing haze, gentle shadows on the face, high dynamic range. Shot on 85mm f/1.4 lens from a low angle, shallow depth of field, subject sharply in focus, ultra-detailed skin, hair strands and fabric texture, romantic ethereal mood, professional fashion editorial photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "regal_throne",
+          "name": "Regal Throne",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Cinematic/Regal%20Throne.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Cinematic low-angle royal portrait of a young person lounging confidently on an ornate golden baroque throne with red velvet upholstery, one arm resting on a carved gilded armrest, other hand relaxed over the knee, legs crossed, head slightly tilted, intense, calm, powerful gaze straight at the camera. Messy wavy black hair falling over the forehead, strong eyebrows, defined jawline, light stubble, dark expressive eyes, a ring on one finger.",
+          "style_desc_prompt": "Wearing a black velvet royal jacket with intricate gold embroidery, a high embroidered mandarin collar, ivory embellished cuffs, black tailored trousers. Background: a grand palace hall with gilded walls and pillars, glowing crystal chandeliers with candle lights, warm golden bokeh, deep red and gold decor. Warm dramatic lighting, soft golden rim light on face and shoulders, rich shadows, high contrast, luxurious color palette of black, gold and deep crimson. Shot on 35mm f/1.8 lens from a low angle, shallow depth of field, subject sharply in focus, ultra-detailed skin, velvet and gold embroidery texture, majestic powerful mood, professional fashion editorial photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "neon_rain_over_the_shoulder",
+          "name": "Neon Rain Over-the-Shoulder",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Cinematic/Neon%20Rain%20Over-the-Shoulder.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Cinematic over-the-shoulder portrait of a young person standing in heavy night rain, glancing back at the camera with an intense, moody, confident gaze, head slightly turned, dark expressive eyes with defined winged eyeliner, strong eyebrows, bold deep red lips, small hoop earring. Long black wet hair clinging to the face and shoulder, water streaming through the strands, glistening raindrops and water beads on skin, wet bare shoulder in sharp focus.",
+          "style_desc_prompt": "Wearing a sleek black sleeveless top soaked and glossy from the rain. Background: a rain-soaked city street at night, heavy falling rain streaks backlit in cool blue, large colorful neon bokeh circles in orange, red, pink, and blue, reflective wet pavement with glowing light reflections. Dramatic moody lighting, warm amber rim light on the face against cool blue ambient tones, teal and orange color grading, high contrast, deep blacks, dramatic shadows. Shot on 85mm f/1.2 lens, extremely shallow depth of field, subject razor sharp, background creamy blurred, frozen raindrop motion, ultra-detailed skin texture and water droplets, cinematic film still, professional fashion editorial photography, sensual yet elegant mood, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        },
+        {
+          "id": "neon_rain_cyberpunk",
+          "name": "Neon Rain Cyberpunk",
+          "preview_url": "https://YOUR-CDN/Images/Top%20Carousel/Cinematic/Neon%20Rain%20Cyberpunk.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 15,
+          "gender": "all",
+          "style_title_prompt": "Cinematic cyberpunk night portrait of a young person standing on a rain-soaked city street, shoulders turned away, head tilted back toward the camera, looking over the shoulder with an intense, cool, mysterious gaze, lips slightly parted. Long black wavy messy hair, slightly wet and windblown, strong eyebrows, smoky dark eyes, glossy natural lips, a small hoop earring. Wearing an oversized black glossy leather jacket with a raised collar, silver zipper details and wet reflective texture.",
+          "style_desc_prompt": "Background: a futuristic neon-lit downtown street at night, glowing pink, magenta, blue and cyan neon signs, tall skyscrapers, blurred car tail lights, wet asphalt with colorful neon reflections, light rain mist, large colorful bokeh. Dramatic split lighting, hot pink and magenta light on one side of the face, electric blue light on the other, strong rim light on hair strands and jacket, deep shadows, high contrast, saturated neon color palette. Shot on 85mm f/1.4 lens, shallow depth of field, subject sharply in focus, ultra-detailed skin, hair strands and wet leather texture, moody Blade Runner-style cinematic film still, edgy confident mood, professional fashion editorial photography, 16:9 widescreen, 8K, photorealistic, masterpiece."
+        }
+      ]
+    }
+  ]
+}

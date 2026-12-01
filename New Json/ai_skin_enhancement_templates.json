@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "global": {
+    "output": {
+      "format": "png",
+      "default_aspect_ratio": "9:16"
+    }
+  },
+  "categories": [
+    {
+      "id": "ai_skin_enhancement",
+      "name": "AI Skin Enhancement",
+      "templates": [
+        {
+          "id": "skin_clear_skin",
+          "name": "Clear Skin",
+          "preview_url": "https://YOUR-CDN/templates/skin_clear_skin.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Retouch the skin to look clear and blemish-free: remove spots, redness and small blemishes and even out the complexion, while keeping a realistic skin texture. Photorealistic, natural-looking skin, sharp focus."
+        },
+        {
+          "id": "skin_glow_boost",
+          "name": "Glow Boost",
+          "preview_url": "https://YOUR-CDN/templates/skin_glow_boost.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Give the skin a healthy, radiant glow with soft luminous highlights on the cheeks, forehead and nose bridge and a warm, fresh look, while keeping a realistic skin texture. Photorealistic, natural-looking skin, sharp focus."
+        },
+        {
+          "id": "skin_even_tone",
+          "name": "Even Tone",
+          "preview_url": "https://YOUR-CDN/templates/skin_even_tone.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Even out the skin tone: reduce redness, dark patches and discoloration for a consistent, balanced complexion, while keeping a realistic skin texture. Photorealistic, natural-looking skin, sharp focus."
+        },
+        {
+          "id": "skin_matte_finish",
+          "name": "Matte Finish",
+          "preview_url": "https://YOUR-CDN/templates/skin_matte_finish.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Give the skin a soft matte finish: reduce oily shine and harsh highlights for a smooth, powdered, shine-free look, while keeping a realistic skin texture. Photorealistic, natural-looking skin, sharp focus."
+        },
+        {
+          "id": "skin_dewy_look",
+          "name": "Dewy Look",
+          "preview_url": "https://YOUR-CDN/templates/skin_dewy_look.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Give the skin a fresh, hydrated dewy look with a soft natural sheen on the cheekbones, forehead and nose bridge, while keeping a realistic skin texture. Photorealistic, natural-looking skin, sharp focus."
+        },
+        {
+          "id": "skin_natural_texture",
+          "name": "Natural Texture",
+          "preview_url": "https://YOUR-CDN/templates/skin_natural_texture.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Retouch the skin very lightly: keep the visible natural skin texture and pores and only softly reduce obvious blemishes, with minimal smoothing. Photorealistic, natural-looking skin, sharp focus."
+        },
+        {
+          "id": "skin_acne_fix",
+          "name": "Acne Fix",
+          "preview_url": "https://YOUR-CDN/templates/skin_acne_fix.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Remove acne, pimples, scars and dark spots from the skin and calm the redness around them, while keeping the natural skin texture on the rest of the face. Photorealistic, natural-looking skin, sharp focus."
+        },
+        {
+          "id": "skin_camera_ready",
+          "name": "Camera Ready",
+          "preview_url": "https://YOUR-CDN/templates/skin_camera_ready.jpg",
+          "num_inputs": 1,
+          "min_people": 1,
+          "aspect_ratio": "9:16",
+          "cost_coins": 5,
+          "gender": "all",
+          "prompt": "Keep the person's face shape, facial features, expression, hair, outfit and background unchanged. Keep the skin tone natural, without lightening or darkening it. Give the skin a polished, camera-ready finish: smooth and even with a subtle healthy glow and crisp fine detail, flattering and natural. Photorealistic, natural-looking skin, sharp focus."
+        }
+      ]
+    }
+  ]
+}
