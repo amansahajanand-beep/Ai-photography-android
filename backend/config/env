@@ -31,6 +31,7 @@ TOKEN_COST_SMART_SKIN=1
 # Top Carousel entry ids always shown first, in this order (comma separated), e.g. diwali or diwali,christmas. Empty = normal order. Needs a restart.
 TOP_CAROUSEL_FIRST=halloween, diwali, christmas, cinematic
 
-# --- Test mode: true = generation routes skip AILab and tokens and return a mockup image ---
+# --- Test mode: MOCK_AI=true = generation routes skip AILab and return a mockup image; tokens are still charged ---
 MOCK_AI=false
+# MOCK_AI_FREE=true also skips the token charge (needs MOCK_AI=true)
 # MOCK_AI_IMAGE=/templates/mockup.png
