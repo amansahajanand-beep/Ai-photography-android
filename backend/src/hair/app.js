@@ -85,6 +85,8 @@ console.log(
 // Routes
 // ============================================
 
+// Admin-managed media (Supabase Storage) under the same relative "/images/..." paths the app already loads.
+app.get("/images/_media/*mediaPath", require("./utils/hairApi/adminCatalog").mediaRedirect);
 app.use("/", imageRoutes);
 app.use("/api", hairstyleRoutes);
 app.use("/api", limitStatusRoutes);

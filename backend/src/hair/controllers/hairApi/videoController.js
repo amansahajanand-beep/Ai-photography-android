@@ -1,8 +1,12 @@
 const videoService = require("../../utils/hairApi/videoService");
+const { getAdminVideos, mergeVideos } = require("../../utils/hairApi/adminHome");
 
-exports.getAllVideos = (req, res) => {
+// Admin-managed home content when configured and reachable, otherwise the folders scanned at startup.
+const getVideos = async () => mergeVideos(await getAdminVideos(), global.videos || videoService.getVideosFromFolders());
+
+exports.getAllVideos = async (req, res) => {
   try {
-    const videos = global.videos || videoService.getVideosFromFolders();
+    const videos = await getVideos();
     res.json({
       success: true,
       data: videos
@@ -18,10 +22,10 @@ exports.getAllVideos = (req, res) => {
 
 const IMAGE_CATEGORIES = new Set(["homeimages", "introimages"]);
 
-exports.getVideosByCategory = (req, res) => {
+exports.getVideosByCategory = async (req, res) => {
   try {
     const category = (req.query.category || req.params.category || "").toString().toLowerCase();
-    const videos = global.videos || videoService.getVideosFromFolders();
+    const videos = await getVideos();
     const categories = Object.keys(videos);
 
     if (!category) {

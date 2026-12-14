@@ -1,13 +1,21 @@
 const fs = require("fs");
 const imageService = require("../../utils/hairApi/imageService");
+const { getAdminImages, mergeWithDisk } = require("../../utils/hairApi/adminCatalog");
+
+// Admin-managed catalog when configured and reachable, otherwise the disk scan loaded at startup.
+const platformOf = (req) => {
+  const p = String(req.get("x-platform") || req.query.platform || "").toLowerCase();
+  return p === "android" || p === "ios" ? p : "";
+};
+const getStore = async (req) => mergeWithDisk(await getAdminImages(platformOf(req)), global.images);
 
 /**
  * Get all categories
  * @route GET /api/categories
  */
-exports.getAllCategories = (req, res) => {
+exports.getAllCategories = async (req, res) => {
   try {
-    const categories = imageService.getCategories(global.images);
+    const categories = imageService.getCategories(await getStore(req));
     res.json({
       success: true,
       count: categories.length,
@@ -26,11 +34,11 @@ exports.getAllCategories = (req, res) => {
  * Get all images from all categories
  * @route GET /api/images
  */
-exports.getAllImages = (req, res) => {
+exports.getAllImages = async (req, res) => {
   try {
     res.json({
       success: true,
-      data: global.images
+      data: await getStore(req)
     });
   } catch (error) {
     res.status(500).json({
@@ -45,19 +53,20 @@ exports.getAllImages = (req, res) => {
  * Get images by category or category/subcategory
  * @route GET /api/images/:category/:subCategory?
  */
-exports.getImagesByCategory = (req, res) => {
+exports.getImagesByCategory = async (req, res) => {
   try {
+    const store = await getStore(req);
     const category = (req.query.category || req.params.category || "").toString().toLowerCase();
     const subCategory = (req.query.subCategory || req.query.subcategory || req.params.subCategory || "").toString().toLowerCase();
     const page = Math.max(parseInt(req.query.page, 10) || 1, 1);
     const limit = Math.max(parseInt(req.query.limit, 10) || 20, 1);
-    const categories = imageService.getCategories(global.images);
+    const categories = imageService.getCategories(store);
 
     let images = [];
     let categoryLabel = "all";
 
     if (!category) {
-      images = Object.values(global.images).flat();
+      images = Object.values(store).flat();
     } else {
       const matchedCategory = categories.find((cat) => cat.toLowerCase() === category);
 
@@ -70,7 +79,7 @@ exports.getImagesByCategory = (req, res) => {
         });
       }
 
-      images = global.images[matchedCategory];
+      images = store[matchedCategory];
       categoryLabel = matchedCategory;
 
       if (subCategory) {

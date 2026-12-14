@@ -198,9 +198,31 @@ test('admin outage after a good answer: the last good copy is served', async () 
   }
 });
 
-test('/hair routes are unchanged: served from disk, admin not called', async () => {
+test('/hair is served from disk when the hair settings are not set (admin not called)', async () => {
   const r = await request(app).get('/hair/api/images').query({ category: 'beard' }).expect(200);
   assert.equal(r.body.success, true);
   assert.ok(r.body.images.length > 0 && r.body.images.every((i) => i.afterImage.startsWith('/images/Beard/')));
+  const v = await request(app).get('/hair/api/videos').query({ category: 'HomeVideo' }).expect(200);
+  assert.ok(v.body.videos.every((i) => i.url.startsWith('/videos/homeVideo/')));
   assert.equal(admin.calls.length, 0);
+});
+
+test('/hair through the real app: Beard from the admin; videos fall back to disk when the admin has no /home', async () => {
+  // The hair section reads the same names from the environment (production .env: CATALOG_BASE_URL + CATALOG_API_KEY).
+  process.env.CATALOG_BASE_URL = config.catalogSourceUrl.replace(/\/api\/v1$/, '');
+  process.env.CATALOG_API_KEY = KEY;
+  try {
+    const r = await request(app).get('/hair/api/images').query({ category: 'beard' }).expect(200);
+    assert.deepEqual(r.body.images.map((i) => [i.title, i.afterImage, i.beforeImage]), [['Goatee', '/images/_media/w/beard_goatee.jpg', '/images/_media/b/common.jpg']]);
+    const redirect = await request(app).get('/hair/images/_media/w/beard_goatee.jpg').expect(302);
+    assert.equal(redirect.headers.location, `${S}w/beard_goatee.jpg`);
+    const v = await request(app).get('/hair/api/videos').query({ category: 'HomeVideo' }).expect(200);
+    assert.ok(v.body.count > 0 && v.body.videos.every((i) => i.url.startsWith('/videos/homeVideo/')), 'admin /home missing -> disk');
+    noKeyIn(r);
+    noKeyIn(v);
+    assert.ok(admin.calls.some((c) => c.path === '/api/v1/home' && c.key === KEY));
+  } finally {
+    delete process.env.CATALOG_BASE_URL;
+    delete process.env.CATALOG_API_KEY;
+  }
 });
