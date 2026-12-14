@@ -6,6 +6,8 @@ process.env.CDN_BASE_URL = 'https://cdn.test';
 process.env.WELCOME_TOKENS = '50';
 process.env.ADMIN_API_KEY = 'test-admin-key';
 process.env.TOP_CAROUSEL_FIRST = ''; // tests must not depend on the TOP_CAROUSEL_FIRST in a developer's .env
+// Same for the admin catalog: tests use the local MongoDB catalog unless a test turns the catalog source on itself.
+for (const k of ['CATALOG_SOURCE_URL', 'CATALOG_SOURCE_KEY', 'CATALOG_BASE_URL', 'CATALOG_API_KEY']) process.env[k] = '';
 
 // Small throw-away hair public folder (Beard + videos) so the /hair routes can be tested.
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hair-public-'));
