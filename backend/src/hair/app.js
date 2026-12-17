@@ -66,6 +66,16 @@ app.use("/api/smart-skin", hairApiLimiter);
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+// Some clients glue the media "url" returned by /api/videos/:category (e.g. "/videos/get_coins/x.mp4") onto the
+// "/hair/api/videos/" endpoint, producing /api/videos//videos/get_coins/x.mp4. Rewrite that to the real media path.
+// Only paths with a further segment after videos|images match, so /api/videos and /api/videos/:category are untouched.
+app.use((req, res, next) => {
+  if (req.method === "GET" || req.method === "HEAD") {
+    req.url = req.url.replace(/^\/api\/videos\/+(videos|images)\/(?=.)/, "/$1/");
+  }
+  next();
+});
+
 app.use(express.static(PUBLIC_DIR));
 
 // ============================================
