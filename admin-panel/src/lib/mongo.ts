@@ -1,6 +1,7 @@
 import "server-only";
 import { MongoClient, type Document } from "mongodb";
 import { serverEnv } from "@/lib/env";
+import { bridgeCall, bridgeGetDevice } from "@/lib/bridge-client";
 
 // Optional bridge to the EXISTING backend's MongoDB (collections written by the Node backend:
 // "usages" = device token balances, "generationhistories" = hairstyle / beard generations).
@@ -11,21 +12,9 @@ const globalForMongo = globalThis as unknown as { __mongo?: Promise<MongoClient>
 const viaBridge = () => Boolean(serverEnv.bridgeUrl && serverEnv.bridgeKey);
 export const isMongoConfigured = () => viaBridge() || Boolean(serverEnv.mongoUri);
 
-/** Calls the bridge service (HTTPS + bearer key). Plain http is only allowed for localhost. */
-async function bridge<T>(path: string, init?: { method?: "GET" | "POST"; body?: unknown }): Promise<T> {
-  const base = new URL(serverEnv.bridgeUrl);
-  const local = ["localhost", "127.0.0.1", "[::1]"].includes(base.hostname);
-  if (base.protocol !== "https:" && !local) throw new Error("BRIDGE_URL must use https:// (plain http is only allowed for localhost).");
-  const res = await fetch(`${serverEnv.bridgeUrl}${path}`, {
-    method: init?.method ?? "GET",
-    headers: { authorization: `Bearer ${serverEnv.bridgeKey}`, ...(init?.body ? { "content-type": "application/json" } : {}) },
-    body: init?.body ? JSON.stringify(init.body) : undefined,
-    cache: "no-store",
-    signal: AbortSignal.timeout(10_000),
-  });
-  if (!res.ok) throw new Error(res.status === 401 ? "The bridge rejected the key (check BRIDGE_KEY)." : `The bridge returned ${res.status}.`);
-  return (await res.json()) as T;
-}
+const bridgeCfg = () => ({ url: serverEnv.bridgeUrl, key: serverEnv.bridgeKey });
+/** Calls the bridge service (HTTPS + bearer key; plain http only for localhost). Throws a BridgeError the admin can read. */
+const bridge = <T>(path: string, init?: { method?: "GET" | "POST"; body?: unknown }) => bridgeCall<T>(bridgeCfg(), path, init);
 const qs = (o: Record<string, string | number | undefined>) => new URLSearchParams(Object.entries(o).filter(([, v]) => v !== undefined && v !== "").map(([k, v]) => [k, String(v)])).toString();
 
 async function db() {
@@ -84,10 +73,7 @@ export async function listDevices({ q, page, limit }: { q?: string; page: number
 
 /** One device by its exact id (null when the app has never registered it). */
 export async function getDevice(deviceId: string): Promise<DeviceRow | null> {
-  if (viaBridge()) {
-    const { items } = await listDevices({ q: deviceId, page: 1, limit: 50 });
-    return items.find((d) => d.device_id === deviceId) ?? null;
-  }
+  if (viaBridge()) return bridgeGetDevice<DeviceRow>(bridgeCfg(), deviceId);
   const r = await (await db()).collection("usages").findOne({ device_id: deviceId });
   if (!r) return null;
   return {

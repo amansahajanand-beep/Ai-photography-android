@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "import:reference": "tsx scripts/import-reference.ts",
     "create-admin": "tsx scripts/create-admin.ts",
-    "mongo:tunnel": "node scripts/mongo-tunnel.mjs"
+    "mongo:tunnel": "node scripts/mongo-tunnel.mjs",
+    "test:bridge-client": "node --import tsx --test test/bridge-client.test.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

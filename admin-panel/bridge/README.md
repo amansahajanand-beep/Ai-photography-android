@@ -14,10 +14,14 @@ It only reads two collections (`usages`, `generationhistories`) and its only wri
 |---|---|---|
 | GET | `/health` | liveness check |
 | GET | `/devices?q&page&limit` | device list with token balance |
+| GET | `/devices/:id` | one device by its exact id (404 if the app never registered it) |
 | GET | `/devices/totals` | device count and tokens in circulation |
 | GET | `/generations?q&status&page&limit` | generation history |
 | GET | `/generations/per-day?days` | counts for the dashboard graph |
 | POST | `/devices/:id/tokens` `{ "delta": 10 }` | add or remove tokens |
+
+> Deploying on the admin server with MongoDB Atlas: follow **DEPLOY.md** (the steps below are the older generic ones).
+> Tests: `npm test` (fake database, no MongoDB needed).
 
 ## Deploy on the server
 
