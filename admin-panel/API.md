@@ -59,6 +59,24 @@ curl -X POST $BASE/api/admin/devices/DEVICE123/coins -H "Authorization: Bearer $
   -d '{"delta":50,"reason":"Gift"}'
 ```
 
+**Give tokens (recommended): read the balance, then add once.** Add-only (positive whole number 1..100000), safe to retry.
+
+| Method | Path | Description |
+|---|---|---|
+| GET | `/api/admin/devices/:deviceId` | Current balance: `{ exists, coins, ... }` |
+| POST | `/api/admin/devices/:deviceId/tokens` | Header `Idempotency-Key: <uuid>` (or `request_id` in the body), body `{ "amount": 25, "reason": "Support gift" }`. Returns `{ balance, duplicate, request_id }`. The same key never adds twice (`duplicate:true` returns the first result). 404 device unknown, 409 key reused for another grant or still in progress, 503 bridge/database unavailable (tokens may not have been added: check the balance, then use a NEW key) |
+
+Where the tokens go: if `BACKEND_API_URL` + `BACKEND_ADMIN_KEY` are set, the panel calls the Android backend's admin token API (spec: `BACKEND_ADMIN_TOKEN_API.md`); otherwise it uses the bridge / MongoDB.
+
+
+
+Grants are recorded in the admin panel's own table `token_grants` (migration `0006_token_grants.sql`).
+
+```
+curl -X POST $BASE/api/admin/devices/DEVICE123/tokens -H "Authorization: Bearer $TOKEN" -H "content-type: application/json" \
+  -H "Idempotency-Key: $(uuidgen)" -d '{"amount":25,"reason":"Gift"}'
+```
+
 Display order: drag-and-drop in the panel (new rows are appended at the end).
 Images: upload with `POST /api/media/upload` (multipart `file`, admin session) and use the returned path in `image_path` / `preview_path`.
 

@@ -11,7 +11,10 @@
     "import:reference": "tsx scripts/import-reference.ts",
     "create-admin": "tsx scripts/create-admin.ts",
     "mongo:tunnel": "node scripts/mongo-tunnel.mjs",
-    "test:bridge-client": "node --import tsx --test test/bridge-client.test.mjs"
+    "test:bridge-client": "node --import tsx --test test/bridge-client.test.mjs",
+    "test:token-grants": "node --import tsx --test test/token-grants.test.mjs",
+    "test": "npm run test:bridge-client && npm run test:token-grants && npm run test:backend-tokens && npm --prefix bridge test",
+    "test:backend-tokens": "node --import tsx --test test/backend-tokens.test.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

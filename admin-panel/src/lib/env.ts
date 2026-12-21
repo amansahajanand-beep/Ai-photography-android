@@ -31,6 +31,17 @@ export const serverEnv = {
   get bridgeKey() {
     return process.env.BRIDGE_KEY ?? "";
   },
+  /** Optional: the Android backend's own admin token API (preferred for giving tokens: no database access needed here). */
+  get backendApiUrl() {
+    return (process.env.BACKEND_API_URL ?? "").replace(/\/+$/, "");
+  },
+  get backendAdminKey() {
+    return process.env.BACKEND_ADMIN_KEY ?? "";
+  },
+  /** Path of the backend's admin token API (GET <path>/:device_id, POST <path>/add). */
+  get backendTokensPath() {
+    return (process.env.BACKEND_ADMIN_TOKENS_PATH ?? "/hair/api/admin/tokens").replace(/\/+$/, "");
+  },
 };
 
 /** Everything the panel needs to start: public keys plus the server-only service-role key. */

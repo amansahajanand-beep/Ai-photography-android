@@ -9,6 +9,7 @@ const imageRoutes = require("./routes/hairApi/imageRoutes");
 const hairstyleRoutes = require("./routes/hairstyle-api/hairstyle.routes");
 const limitStatusRoutes = require("./routes/hairstyle-api/limitStatus.routes");
 const ailabRoutes = require("./routes/ailab/ailab.routes");
+const adminTokensRoutes = require("./routes/admin/adminTokens.routes");
 
 const app = express();
 
@@ -101,6 +102,8 @@ app.use("/", imageRoutes);
 app.use("/api", hairstyleRoutes);
 app.use("/api", limitStatusRoutes);
 app.use("/api", ailabRoutes);
+// Admin Panel token API (own key ADMIN_TOKEN_API_KEY, header x-admin-key). Disabled (503) while the key is empty.
+app.use("/api/admin/tokens", adminTokensRoutes);
 
 // ============================================
 // 404 Handler

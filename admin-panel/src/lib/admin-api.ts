@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { PermissionError } from "@/lib/auth";
 import { BridgeError } from "@/lib/bridge-client";
+import { BackendApiError } from "@/lib/backend-tokens-client";
 import { adminClient } from "@/lib/supabase/admin";
 import type { ActionResult } from "@/lib/action";
 
@@ -38,6 +39,7 @@ export async function handle(fn: () => Promise<Response>) {
     return await fn();
   } catch (e) {
     if (e instanceof PermissionError) return apiError(/not signed in/i.test(e.message) ? 401 : 403, /not signed in/i.test(e.message) ? "UNAUTHORIZED" : "FORBIDDEN", e.message);
+    if (e instanceof BackendApiError) return apiError(503, "BACKEND_UNAVAILABLE", e.message);
     if (e instanceof BridgeError) return apiError(503, "BRIDGE_UNAVAILABLE", e.message);
     console.error(e);
     return apiError(500, "INTERNAL_ERROR", "Something went wrong.");

@@ -1,6 +1,7 @@
 import { PageHeader } from "@/components/admin/page-header";
 import { NotConfigured, EmptyState } from "@/components/admin/empty-state";
 import { AdjustTokens } from "@/components/admin/adjust-tokens";
+import { GiveTokens } from "@/components/admin/give-tokens";
 import { Pager, UrlFilters } from "@/components/admin/data-bits";
 import { Smartphone } from "lucide-react";
 import { Kpi, TableFrame } from "@/components/admin/layout-kit";
@@ -42,7 +43,7 @@ export default async function UsersPage(props: PageProps<"/users">) {
 
   return (
     <>
-      <PageHeader title="Users & devices" description="Every device that registered with the backend, its token balance and last activity." actions={canAdjust ? <AdjustTokens /> : undefined} />
+      <PageHeader title="Users & devices" description="Every device that registered with the backend, its token balance and last activity." actions={canAdjust ? <GiveTokens /> : undefined} />
       {error ? (
         <NotConfigured title="Could not read devices"><p>{error}</p></NotConfigured>
       ) : (
