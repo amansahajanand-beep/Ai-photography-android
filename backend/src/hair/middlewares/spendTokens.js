@@ -1,6 +1,7 @@
 const usageService = require("../services/hairstyle-api/usage.service");
 
 const { costOf } = require("../services/hairstyle-api/coinCost.service");
+const { templateCostFor } = require("../utils/hairApi/adminCatalog");
 
 /**
  * Charges tokens for one generation, keyed by body.device_id (put it AFTER the multer upload
@@ -10,7 +11,9 @@ const { costOf } = require("../services/hairstyle-api/coinCost.service");
  */
 module.exports = (costEnvName) => async (req, res, next) => {
     try {
-        const cost = await costOf(costEnvName);
+        // The template's own price (set in the admin panel) wins; otherwise the feature price.
+        const templateCost = await templateCostFor(req.body).catch(() => null);
+        const cost = templateCost !== null ? templateCost : await costOf(costEnvName);
         if (cost === 0) return next();
 
         const raw = req.body?.device_id;

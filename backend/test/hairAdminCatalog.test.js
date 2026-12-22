@@ -63,12 +63,12 @@ test('builds the legacy Beard / Fun / Home shapes with relative media paths', as
   assert.deepEqual(store.Beard, [{
     _id: 1, title: 'Goatee', description: 'Simple chin beard',
     beforeImage: '/images/_media/hair/Beard/common_image.jpg', afterImage: '/images/_media/hair/Beard/Goatee.jpg',
-    value: 'Goatee', category: 'Beard', categoryId: 'beard', cost_coins: 10,
+    value: 'Goatee', category: 'Beard', categoryId: 'beard', cost_coins: 10, template_id: 'b1',
   }]);
   assert.deepEqual(store.Fun[0], {
     _id: 2, title: 'Pink Spiky', description: 'Fun Pink Spiky', image: '/images/_media/fun/Spiky.png',
     beforeImage: '/images/_media/fun/before.png', afterImage: '/images/_media/fun/Spiky.png',
-    value: 'Spiky', hairstyle: 'Spiky', hairColor: 'pink', category: 'Men', subCategory: 'Men', categoryId: 'men', cost_coins: 10,
+    value: 'Spiky', hairstyle: 'Spiky', hairColor: 'pink', category: 'Men', subCategory: 'Men', categoryId: 'men', cost_coins: 10, template_id: 'f1',
   });
   assert.equal(store.Fun[1].subCategory, 'Teens', 'a new admin sub-category becomes a new subcategory');
   assert.equal(store.Fun[1].beforeImage, null);
@@ -115,4 +115,14 @@ test('/images/_media redirects only to the Supabase Storage origin learned from 
   assert.deepEqual(redirect, [302, `${S}fun/Pink%20Spiky.png`]);
   await mediaRedirect({ params: { mediaPath: ['..', 'x'] } }, res, () => { nextCalled = true; });
   assert.ok(nextCalled, 'dot-dot segments are not redirected');
+});
+
+test('templateCostFor: the template price wins, by template_id or by the style name', async () => {
+  admin.fun_men = [tpl({ id: 'f1', name: 'Pink Spiky', value: 'Spiky', cost_coins: 25 })];
+  const { templateCostFor } = fresh();
+  assert.equal(await templateCostFor({ template_id: 'f1' }), 25);
+  assert.equal(await templateCostFor({ hair_style: 'Spiky' }), 25);
+  assert.equal(await templateCostFor({ beard_style: 'goatee' }), 10);
+  assert.equal(await templateCostFor({ template_id: 'nope' }), null, 'unknown id -> feature price');
+  assert.equal(await templateCostFor({ hair_style: 'Unknown' }), null);
 });
