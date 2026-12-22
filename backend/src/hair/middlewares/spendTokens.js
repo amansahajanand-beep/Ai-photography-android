@@ -14,6 +14,8 @@ module.exports = (costEnvName) => async (req, res, next) => {
         // The template's own price (set in the admin panel) wins; otherwise the feature price.
         const templateCost = await templateCostFor(req.body).catch(() => null);
         const cost = templateCost !== null ? templateCost : await costOf(costEnvName);
+        const b = req.body || {};
+        console.log(`[spend] ${costEnvName} cost=${cost} (${templateCost !== null ? "template" : "feature fallback"}) template_id=${b.template_id || "-"} hair_style=${b.hair_style || "-"} beard_style=${b.beard_style || "-"} style_title=${(b.style_title || "-").slice(0, 40)} type=${b.type || "-"}`);
         if (cost === 0) return next();
 
         const raw = req.body?.device_id;
