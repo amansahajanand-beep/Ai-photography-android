@@ -126,3 +126,11 @@ test('templateCostFor: the template price wins, by template_id or by the style n
   assert.equal(await templateCostFor({ template_id: 'nope' }), null, 'unknown id -> feature price');
   assert.equal(await templateCostFor({ hair_style: 'Unknown' }), null);
 });
+
+test('templateCostFor: cartoon `type` matches only a template whose value is that AILab type', async () => {
+  admin.fun_men = [tpl({ id: 'f9', name: 'anime', value: 'Spiky', cost_coins: 99 })]; // a non-cartoon template named "anime"
+  admin.fun_teens = [tpl({ id: 'anime', name: 'Anime Style', value: 'anime', cost_coins: 12 })];
+  const { templateCostFor } = fresh();
+  assert.equal(await templateCostFor({ type: 'anime' }), 12);
+  assert.equal(await templateCostFor({ type: 'artstyle' }), null, 'no template for it -> feature price');
+});
