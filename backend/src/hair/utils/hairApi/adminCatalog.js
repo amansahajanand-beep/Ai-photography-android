@@ -72,6 +72,7 @@ const beardItem = (t) => ({
   category: "Beard",
   categoryId: "beard",
   cost_coins: t.cost_coins,
+  template_id: t.id,
 });
 
 const funItem = (t, sub) => {
@@ -89,6 +90,7 @@ const funItem = (t, sub) => {
     subCategory: sub,
     categoryId: sub.toLowerCase(),
     cost_coins: t.cost_coins,
+    template_id: t.id,
   };
 };
 
@@ -102,6 +104,7 @@ const homeItem = (t, sub, folder) => ({
   categoryId: sub.toLowerCase(),
   hairstyle: t.name,
   cost_coins: t.cost_coins,
+  template_id: t.id,
 });
 
 // Sub-category label for a child category: "Men", "Women", "Baby" keep their legacy keys; new ones use their name.
@@ -193,4 +196,63 @@ async function mediaRedirect(req, res, next) {
   res.redirect(302, `${mediaOrigin}/storage/v1/object/public/media/${rest}`);
 }
 
-module.exports = { getAdminImages, mergeWithDisk, mediaRedirect, source, get, media };
+
+// ---- Template price lookup (used when a generation is charged) ----
+// Every admin template carries its own cost_coins. A generation request names its template either by
+// `template_id` (the admin template slug) or by the style it sends (hair_style / beard_style / style_title / type).
+const norm = (v) => (typeof v === "string" ? v.trim().toLowerCase() : "");
+const isCost = (n) => Number.isInteger(n) && n >= 0;
+let costCache = null; // { at, byId: Map, byName: Map }
+let costInflight = null;
+
+async function buildCosts(src) {
+  const { data: cats } = await get(src, "/categories");
+  const slugs = [];
+  for (const c of cats || []) {
+    if (c.children?.length) slugs.push(...c.children.map((k) => k.id));
+    else slugs.push(c.id);
+  }
+  const byId = new Map();
+  const byName = new Map();
+  for (const slug of slugs) {
+    let list = [];
+    try { list = await items(src, slug, ""); } catch (e) { console.error(`template costs: ${slug}:`, e.message); }
+    for (const t of list) {
+      if (!isCost(t.cost_coins)) continue;
+      if (t.id) byId.set(norm(t.id), t.cost_coins);
+      for (const k of [t.name, t.value, t.id]) {
+        const key = norm(k);
+        if (key && !byName.has(key)) byName.set(key, t.cost_coins);
+      }
+    }
+  }
+  return { at: Date.now(), byId, byName };
+}
+
+async function getCosts() {
+  const src = source();
+  if (!src) return null;
+  if (costCache && Date.now() - costCache.at < TTL_MS()) return costCache;
+  if (!costInflight) {
+    costInflight = buildCosts(src)
+      .then((c) => (costCache = c))
+      .catch((e) => { console.error("Template costs unavailable:", e.message); return costCache; })
+      .finally(() => { costInflight = null; });
+  }
+  return costInflight;
+}
+
+/** Price in coins of the template a generation request is for, or null (caller then uses the feature price). */
+async function templateCostFor(body = {}) {
+  const c = await getCosts();
+  if (!c) return null;
+  const id = norm(body.template_id);
+  if (id) return c.byId.has(id) ? c.byId.get(id) : null;
+  for (const f of ["hair_style", "beard_style", "style_title", "type"]) {
+    const key = norm(body[f]);
+    if (key && c.byName.has(key)) return c.byName.get(key);
+  }
+  return null;
+}
+
+module.exports = { getAdminImages, mergeWithDisk, mediaRedirect, source, get, media, templateCostFor };

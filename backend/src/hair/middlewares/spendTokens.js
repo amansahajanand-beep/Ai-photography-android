@@ -1,9 +1,7 @@
 const usageService = require("../services/hairstyle-api/usage.service");
 
-const costOf = (envName) => {
-    const n = parseInt(process.env[envName], 10);
-    return Number.isInteger(n) && n >= 0 ? n : 1;
-};
+const { costOf } = require("../services/hairstyle-api/coinCost.service");
+const { templateCostFor } = require("../utils/hairApi/adminCatalog");
 
 /**
  * Charges tokens for one generation, keyed by body.device_id (put it AFTER the multer upload
@@ -13,7 +11,11 @@ const costOf = (envName) => {
  */
 module.exports = (costEnvName) => async (req, res, next) => {
     try {
-        const cost = costOf(costEnvName);
+        // The template's own price (set in the admin panel) wins; otherwise the feature price.
+        const templateCost = await templateCostFor(req.body).catch(() => null);
+        const cost = templateCost !== null ? templateCost : await costOf(costEnvName);
+        const b = req.body || {};
+        console.log(`[spend] ${costEnvName} cost=${cost} (${templateCost !== null ? "template" : "feature fallback"}) template_id=${b.template_id || "-"} hair_style=${b.hair_style || "-"} beard_style=${b.beard_style || "-"} style_title=${(b.style_title || "-").slice(0, 40)} type=${b.type || "-"}`);
         if (cost === 0) return next();
 
         const raw = req.body?.device_id;
