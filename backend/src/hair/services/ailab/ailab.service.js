@@ -26,6 +26,8 @@ function degree(value, name, fallback) {
 }
 
 /** AI Photography: asynchronous (task_id, then polling). */
+exports.PORTRAIT_TYPES = PORTRAIT_TYPES;
+
 exports.aiPhotography = async (req) => {
     const styleTitle = text(req.body?.style_title);
     const styleDesc = text(req.body?.style_desc);
