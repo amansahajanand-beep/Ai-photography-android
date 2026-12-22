@@ -150,3 +150,10 @@ test('templateCostFor: cartoon `type` matches only a template whose value is tha
   assert.equal(await templateCostFor({ type: 'anime' }), 12);
   assert.equal(await templateCostFor({ type: 'artstyle' }), null, 'no template for it -> feature price');
 });
+
+test('templateCostFor: AI photography matches the style_title prompt the app sends', async () => {
+  admin.fun_men = [tpl({ id: 'pp', name: 'Pink Princess', value: 'x', style_title_prompt: 'Create a dreamy full-length fairy-princess portrait', cost_coins: 15 })];
+  const { templateCostFor } = fresh();
+  assert.equal(await templateCostFor({ style_title: '  Create a dreamy full-length fairy-princess portrait ' }), 15);
+  assert.equal(await templateCostFor({ style_title: 'Some other prompt' }), null);
+});

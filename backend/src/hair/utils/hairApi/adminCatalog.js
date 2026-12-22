@@ -214,6 +214,7 @@ async function buildCosts(src) {
   }
   const byId = new Map();
   const byName = new Map();
+  const byTitle = new Map(); // AI photography: the app sends the template's style_title_prompt text as `style_title`
   const byType = new Map(); // cartoon: AILab animation type (template value) -> cost
   const portraitTypes = new Set(require("../../services/ailab/ailab.service").PORTRAIT_TYPES);
   for (const slug of slugs) {
@@ -222,6 +223,8 @@ async function buildCosts(src) {
     for (const t of list) {
       if (!isCost(t.cost_coins)) continue;
       if (t.id) byId.set(norm(t.id), t.cost_coins);
+      const title = norm(t.style_title_prompt);
+      if (title && !byTitle.has(title)) byTitle.set(title, t.cost_coins);
       for (const k of [t.value, t.id]) {
         const key = norm(k);
         if (portraitTypes.has(key) && !byType.has(key)) byType.set(key, t.cost_coins);
@@ -232,7 +235,7 @@ async function buildCosts(src) {
       }
     }
   }
-  return { at: Date.now(), byId, byName, byType };
+  return { at: Date.now(), byId, byName, byType, byTitle };
 }
 
 async function getCosts() {
@@ -257,6 +260,8 @@ async function templateCostFor(body = {}) {
   // Cartoon: `type` is an AILab animation type; match it only against cartoon templates' value, never other categories' names.
   const type = norm(body.type);
   if (type) return c.byType.has(type) ? c.byType.get(type) : null;
+  const title = norm(body.style_title);
+  if (title && c.byTitle.has(title)) return c.byTitle.get(title);
   for (const f of ["hair_style", "beard_style", "style_title"]) {
     const key = norm(body[f]);
     if (key && c.byName.has(key)) return c.byName.get(key);
